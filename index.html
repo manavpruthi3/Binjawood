@@ -26,6 +26,7 @@
     .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:55px}.contact-info h2{font-size:38px;line-height:1.15;color:var(--navy);margin:12px 0 18px}.contact-info p{color:var(--muted)}.contact-item{margin-top:22px}.contact-item b{display:block;color:var(--navy);font-size:12px;text-transform:uppercase;letter-spacing:1px}.contact-item span{color:var(--muted);font-size:14px}
     form{background:var(--paper);padding:30px;border-radius:var(--radius);display:grid;grid-template-columns:1fr 1fr;gap:16px}form label{font-size:12px;font-weight:700;color:#F15A24}form input,form textarea,form select{width:100%;padding:13px 14px;border:1px solid #171717;border-radius:5px;background:#FFFDF9;font:inherit;font-size:13px;margin-top:6px;outline-color:var(--blue)}form .full{grid-column:1/-1}form textarea{min-height:110px;resize:vertical}form button{justify-self:start}
     footer{background:#171717;color:#E8DED3;padding:55px 0 20px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:50px}.footer-brand{color:#FFFDF9;font-size:25px;font-weight:900;font-style:italic;letter-spacing:1.5px}.footer-association{color:#D8C7B7;font-size:12px;margin-top:5px;letter-spacing:.25px}.footer-grid p{font-size:13px;color:#E8DED3;max-width:340px}.footer-grid h4{color:#FFFDF9;margin:0 0 14px}.footer-links{display:grid;gap:8px;font-size:13px}.copyright{border-top:1px solid rgba(255,252,246,.14);margin-top:40px;padding-top:18px;font-size:11px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .contact-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.contact-item a:hover,.footer-links a:hover{color:var(--gold);text-decoration:underline}.contact-info .contact-item span a{overflow-wrap:anywhere}
     @media(max-width:900px){nav{gap:14px}.nav>.btn{display:none}.hero-grid{gap:28px}.about-grid,.feature-grid{gap:35px}.cards{grid-template-columns:repeat(2,1fr)}.client-grid{grid-template-columns:repeat(3,1fr)}}
     @media(max-width:680px){.topbar .container{justify-content:center;text-align:center}.nav{min-height:70px}.brand{min-width:0}.brand img{width:155px;max-height:58px}.brand strong{font-size:12px}.brand small{font-size:9px}.menu-btn{display:block}nav{display:none;position:absolute;top:70px;left:0;right:0;background:#FFFDF9;padding:20px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}nav.open{display:flex}.hero-grid,.about-grid,.feature-grid,.contact-grid{grid-template-columns:1fr}.hero-grid{padding-top:55px;padding-bottom:55px;min-height:0}.hero h1{font-size:43px}.hero-photo{height:290px}.hero-note{margin-top:22px}.about-photo{height:310px}.stats-grid{grid-template-columns:repeat(2,1fr);row-gap:25px}.stat:nth-child(2){border:0}.cards{grid-template-columns:1fr}.feature-photo{height:290px}.gallery-grid{grid-template-columns:1fr 1fr;gap:10px}.gallery-grid .photo,.gallery-grid .photo:nth-child(2),.gallery-grid .photo:nth-child(5){height:180px}.client-grid{grid-template-columns:repeat(2,1fr)}.cta-inner{align-items:flex-start;flex-direction:column}.cta h2{font-size:27px}form{grid-template-columns:1fr;padding:20px}form .full{grid-column:auto}.footer-grid{grid-template-columns:1fr;gap:28px}section{padding:65px 0}.section-head{margin-bottom:30px}.ticks,.feature-list{grid-template-columns:1fr 1fr}}
   </style>
@@ -121,10 +122,11 @@
     <section id="contact">
       <div class="container contact-grid">
         <div class="contact-info"><div class="eyebrow">Get In Touch</div><h2>We'd be happy to hear from you.</h2><p>Reach out to M/s Binjawood Private Limited for business enquiries and further information.</p>
-          <div class="contact-item"><b>Office Address</b><span>[Add registered / office address]</span></div>
-          <div class="contact-item"><b>Phone</b><span>[Add contact number]</span></div>
-          <div class="contact-item"><b>Email</b><span>[Add official email address]</span></div>
-          <div class="contact-item"><b>Business Hours</b><span>[Add working days and hours]</span></div>
+          <div class="contact-item"><b>Office Address</b><span><a href="https://maps.app.goo.gl/jFXtRLtK1mWGsKzcA?g_st=aw" target="_blank" rel="noopener">Binjawood Private Limited, Kaimiri Road, Hisar - 125005 · Get Directions ↗</a></span></div>
+          <div class="contact-item"><b>Phone</b><span><a href="tel:+918950836453">89508-36453</a></span></div>
+          <div class="contact-actions"><a class="btn" href="tel:+918950836453">CALL NOW</a><a class="btn dark" href="https://wa.me/918950836453?text=Hello%20BINJAWOOD%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">WHATSAPP ENQUIRY</a></div>
+          <div class="contact-item"><b>Email</b><span><a href="mailto:binjawoodinfo@gmail.com">binjawoodinfo@gmail.com</a></span></div>
+          <div class="contact-item"><b>Business Hours</b><span>8:00 AM to 6:00 PM</span></div>
         </div>
         <form onsubmit="sendEnquiry(event)">
           <label>Your Name<input required name="name" placeholder="Enter your name"></label>
@@ -133,7 +135,7 @@
           <label>Subject<input name="subject" placeholder="Enquiry subject"></label>
           <label class="full">Message<textarea required name="message" placeholder="How can we help you?"></textarea></label>
           <button class="btn dark" type="submit">SUBMIT ENQUIRY →</button>
-          <small class="full" style="color:#F15A24">Demo form: configure your email/form service before publishing to receive enquiries online.</small>
+          <small class="full" style="color:#F15A24">Your enquiry will open in your email app, addressed to binjawoodinfo@gmail.com.</small>
         </form>
       </div>
     </section>
@@ -142,7 +144,7 @@
   <footer><div class="container">
     <div class="footer-grid"><div><div class="footer-brand">BINJAWOOD</div><div class="footer-association">Binjawood Private Limited in association Urbanwood</div><p>Committed to quality, reliability and lasting business relationships. Add your company's official introduction here.</p></div>
       <div><h4>Quick Links</h4><div class="footer-links"><a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Our Business</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div></div>
-      <div><h4>Contact Information</h4><div class="footer-links"><span>[Office Address]</span><span>[Phone Number]</span><span>[Official Email]</span></div></div>
+      <div><h4>Contact Information</h4><div class="footer-links"><a href="https://maps.app.goo.gl/jFXtRLtK1mWGsKzcA?g_st=aw" target="_blank" rel="noopener">Kaimiri Road, Hisar - 125005 · Directions</a><a href="tel:+918950836453">89508-36453 · Call</a><a href="https://wa.me/918950836453?text=Hello%20BINJAWOOD%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">WhatsApp Enquiry</a><a href="mailto:binjawoodinfo@gmail.com">binjawoodinfo@gmail.com</a><span>Business Hours: 8:00 AM to 6:00 PM</span></div></div>
     </div>
     <div class="copyright"><span>© <span id="year"></span> M/s Binjawood Private Limited. All Rights Reserved.</span><span>Binjawood Private Limited in association Urbanwood</span></div>
   </div></footer>
@@ -166,7 +168,7 @@
         'Name: '+data.get('name')+'\nPhone: '+data.get('phone')+'\nEmail: '+data.get('email')+'\n\nMessage:\n'+data.get('message')
       );
       // Replace the email below with the company's official email address.
-      window.location.href = 'mailto:YOUR-EMAIL@example.com?subject='+subject+'&body='+body;
+      window.location.href = 'mailto:binjawoodinfo@gmail.com?subject='+subject+'&body='+body;
     }
   </script>
 </body>
